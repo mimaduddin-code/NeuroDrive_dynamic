@@ -1,0 +1,8 @@
+2026-12-13 15:16:16 Mulai: 60 titik, kelompok 10, batas macet 600 s
+2026-12-13 15:27:17 Sesi selesai: +10 titik (total 10/60)
+2026-12-13 15:52:03 Sesi selesai: +10 titik (total 20/60)
+2026-12-13 16:03:48 Sesi selesai: +10 titik (total 30/60)
+2026-12-13 16:28:34 Sesi selesai: +10 titik (total 40/60)
+2026-12-13 16:39:50 Sesi selesai: +10 titik (total 50/60)
+2026-12-13 17:03:50 Sesi selesai: +10 titik (total 60/60)
+2026-12-13 17:03:50 Kampanye selesai: 60 berhasil, 0 gagal.

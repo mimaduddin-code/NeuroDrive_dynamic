@@ -1,0 +1,17 @@
+lengan,kelas,n_kelas_ref,n_kelas_vissim,tundaan_google_p25,tundaan_google_p75,n_tundaan_dalam_IQR,antrean_google_p25,antrean_google_p75,n_antrean_dalam_IQR,n_keduanya
+Barat,lenggang,0,43,16.3,46.8,18,120.9,197.9,25,0
+Barat,normal,447,411,76.6,127.0,75,184.6,199.8,6,0
+Barat,padat,32,26,186.9,235.8,15,198.4,243.4,13,1
+Barat,jenuh,321,320,294.7,375.5,23,254.3,333.3,35,16
+Utara,lenggang,0,15,41.3,49.9,8,63.7,72.1,6,0
+Utara,normal,327,308,84.6,150.8,37,95.5,150.3,23,7
+Utara,padat,35,35,200.2,247.6,10,199.5,238.4,13,4
+Utara,jenuh,438,442,286.0,375.0,322,284.0,369.6,123,34
+Timur,lenggang,478,498,30.9,50.9,393,56.5,78.2,58,0
+Timur,normal,200,181,78.2,109.3,45,104.0,133.1,32,0
+Timur,padat,53,46,175.3,265.7,43,173.7,210.7,21,21
+Timur,jenuh,69,75,322.4,449.8,38,261.5,343.4,50,36
+Selatan,lenggang,0,6,37.3,49.9,2,65.4,80.9,13,0
+Selatan,normal,230,226,68.6,107.7,134,95.2,133.3,21,0
+Selatan,padat,35,31,150.5,189.9,14,186.4,219.7,16,0
+Selatan,jenuh,535,537,229.8,286.4,23,267.6,319.9,6,0

@@ -1,0 +1,24 @@
+[sama           ] desain B300: run: asli 1200 | tulis ulang 1200 | selisih 0
+[sama           ] desain B300: set: asli 300 | tulis ulang 300 | selisih 0
+[sama           ] desain B300: set per nilai P1 (min, maks): asli larik (2,), rerata 30 | tulis ulang larik (2,), rerata 30 | selisih 0
+[sama           ] desain B300: pelanggaran D4: asli 0 | tulis ulang 0 | selisih 0
+[sama           ] desain B300: theta sama di empat kelas: asli 1 | tulis ulang 1 | selisih 0
+[sama           ] desain B300: permintaan naik lenggang->jenuh: asli 1 | tulis ulang 1 | selisih 0
+[sama           ] desain B300: benih 1001..1300, satu per set: asli 1 | tulis ulang 1 | selisih 0
+[sama           ] desain B300: di dalam rentang LHS: asli 1 | tulis ulang 1 | selisih 0
+[sama           ] B300: desain di jsonl = berkas desain (P, skala, benih): asli larik (1200, 15), rerata 103.917 | tulis ulang larik (1200, 15), rerata 103.917 | selisih 0
+[sama           ] B300: benih yang dipakai VISSIM = benih desain: asli 0 | tulis ulang 0 | selisih 0
+[sama           ] B300: set lengkap 4 kelas: asli 300 | tulis ulang 300 | selisih 0
+[sama           ] kurva belajar pembaca: R2 CV bersama dan per kelas (5 ukuran x 22): asli larik (5, 22), rerata 0.096151 | tulis ulang larik (5, 22), rerata 0.096151 | selisih 9.71e-17
+[sama           ] alpha terpilih (bersama, per kelas) sama: asli 1 | tulis ulang 1 | selisih 0
+[sama           ] R2 CV pembaca per kelas P1, P6, P7, P10 (300 set): asli larik (4,), rerata 0.225 | tulis ulang larik (4,), rerata 0.225 | selisih 0
+[sama           ] kappa d50 per lengan (dihitung ulang dari posterior M2 putaran 2): asli larik (4,), rerata 1.54767 | tulis ulang larik (4,), rerata 1.54767 | selisih 2.22e-16
+[sama           ] kappa d50 Barat, Utara, Timur, Selatan: asli larik (4,), rerata 1.55 | tulis ulang larik (4,), rerata 1.55 | selisih 0
+[sama           ] theta_B per kelas (40 nilai): asli larik (40,), rerata 37.7195 | tulis ulang larik (40,), rerata 37.7195 | selisih 3.55e-15
+[sama           ] sd antarlipatan pembaca per kelas (40 nilai): asli larik (40,), rerata 2.85537 | tulis ulang larik (40,), rerata 2.85537 | selisih 1.33e-14
+[sama           ] theta_B bersama (10 nilai): asli larik (10,), rerata 35.3888 | tulis ulang larik (10,), rerata 35.3888 | selisih 2.84e-14
+[sama           ] theta_B P1 (lenggang..jenuh): asli larik (4,), rerata 3.225 | tulis ulang larik (4,), rerata 3.225 | selisih 0
+[sama           ] theta_B P6 (s): asli larik (4,), rerata 1.52 | tulis ulang larik (4,), rerata 1.52 | selisih 0
+[sama           ] theta_B P7 (%): asli larik (4,), rerata 5.55 | tulis ulang larik (4,), rerata 5.55 | selisih 0
+[sama           ] theta_B P10: asli larik (4,), rerata 2.785 | tulis ulang larik (4,), rerata 2.785 | selisih 0
+selesai tahap III dalam 810 s: {'sama': 23}

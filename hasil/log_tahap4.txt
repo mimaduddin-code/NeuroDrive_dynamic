@@ -1,0 +1,25 @@
+[sama           ] surrogate 2140: jumlah run latih: asli 2140 | tulis ulang 2140 | selisih 0
+[sama           ] R2 CV 2140: d500, q, d50 (min, maks): asli larik (6,), rerata 0.948167 | tulis ulang larik (6,), rerata 0.948167 | selisih 0
+[sama           ] P(P1 = 6 | y) M0: asli 0.31 | tulis ulang 0.31 | selisih 0
+[sama           ] NUTS M0 sembilan strata: R-hat maks, ESS min, divergensi: asli larik (3,), rerata 297.668 | tulis ulang larik (3,), rerata 297.668 | selisih 0
+[sama           ] NUTS L dan M2: divergensi (tidak dilaporkan di naskah v8): asli larik (2,), rerata 26.5 | tulis ulang larik (2,), rerata 26.5 | selisih 0
+[berbeda        ] M0 strata 6: P6 median dan CrI 90 % (s); naskah menulis 2,65, nilai 2,6446: asli larik (3,), rerata 2.14333 | tulis ulang larik (3,), rerata 2.14 | selisih 0.01
+[sama           ] M0 strata 6: P7 median dan CrI 90 % (%): asli larik (3,), rerata 7.97 | tulis ulang larik (3,), rerata 7.97 | selisih 0
+[sama           ] theta wakil M0: P1, P6, P7 per kelas: asli larik (12,), rerata 5.61281 | tulis ulang larik (12,), rerata 5.61281 | selisih 0
+[dalam toleransi] theta wakil L: P1, P6, P7 per kelas: asli larik (12,), rerata 5.34723 | tulis ulang larik (12,), rerata 5.34723 | selisih 4.77e-07
+[dalam toleransi] theta wakil M2: P1, P6, P7 per kelas: asli larik (12,), rerata 5.27323 | tulis ulang larik (12,), rerata 5.27323 | selisih 9.54e-07
+[dalam toleransi] gamma median M0 campuran strata (min, maks): asli larik (2,), rerata 1.3 | tulis ulang larik (2,), rerata 1.3 | selisih 1.43e-08
+[dalam toleransi] WAIC, dWAIC, se (M0, L, M2): asli larik (3, 3), rerata 27.017 | tulis ulang larik (3, 3), rerata 27.017 | selisih 2.16e-05
+[sama           ] dWAIC M0 dan M2 terhadap L (+- se): asli larik (4,), rerata 3.625 | tulis ulang larik (4,), rerata 3.625 | selisih 0
+[dalam toleransi] kontras kelas - normal (p05, median, p95, P_positif): asli larik (18, 4), rerata 0.170598 | tulis ulang larik (18, 4), rerata 0.170598 | selisih 8.62e-07
+[dalam toleransi] triangulasi: z L dan z M2 (16 pasangan): asli larik (16, 2), rerata -0.303053 | tulis ulang larik (16, 2), rerata -0.303053 | selisih 1.53e-06
+[sama           ] triangulasi: pasangan konsisten dengan L dan M2: asli 15 | tulis ulang 15 | selisih 0
+[sama           ] triangulasi: z P10 kelas padat: asli 2.11 | tulis ulang 2.11 | selisih 0
+[dalam toleransi] validasi 20 set: MAPE, R2, U median dan pita (9 baris): asli larik (9, 6), rerata 5.14788 | tulis ulang larik (9, 6), rerata 5.14788 | selisih 1.2e-05
+[sama           ] validasi 20 set: lolos langkah 14 (9 baris): asli 0/20 0/20 0/20 0/20 0/20 0/20 20/20 0/20 0/20 | tulis ulang 0/20 0/20 0/20 0/20 0/20 0/20 20/20 0/20 0/20 | selisih 0
+[sama           ] validasi tundaan tahap II: MAPE, R2, U median: asli larik (3,), rerata 4.12067 | tulis ulang larik (3,), rerata 4.12067 | selisih 0
+[sama           ] validasi tundaan tahap III: MAPE, R2, U median: asli larik (3,), rerata 9.63733 | tulis ulang larik (3,), rerata 9.63733 | selisih 0
+[sama           ] validasi tundaan tahap IV: MAPE, R2, U median: asli larik (3,), rerata 2.59967 | tulis ulang larik (3,), rerata 2.59967 | selisih 0
+[sama           ] validasi tundaan tahap IV: lolos: asli 20/20 | tulis ulang 20/20 | selisih 0
+[dalam toleransi] H0b VISSIM: MAPE, R2, U median (M0, L, M2 x tundaan, antrean): asli larik (6, 3), rerata 3.72969 | tulis ulang larik (6, 3), rerata 3.72969 | selisih 4.83e-06
+selesai tahap IV dalam 4 s: {'sama': 15, 'dalam toleransi': 8, 'berbeda': 1}

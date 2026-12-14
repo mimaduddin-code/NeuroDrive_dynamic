@@ -1,0 +1,17 @@
+lengan,kelas,antrean_m,tundaan_s,vol_inversi_antrean_kend,vol_webster_kend,vol_greenshields_hulu_kend
+Barat,jenuh,0.0356,0.0366,0.0,0.0,0.0
+Barat,lenggang,0.0738,0.1114,0.0583,,0.0
+Barat,normal,0.0442,0.0492,0.0348,0.0202,0.0
+Barat,padat,0.0378,0.0399,0.0202,0.0146,0.0
+Selatan,jenuh,0.0364,0.0382,0.0,0.0116,0.0
+Selatan,lenggang,0.0754,0.0868,0.0697,,0.0
+Selatan,normal,0.0456,0.0514,0.0396,0.0331,0.0
+Selatan,padat,0.0383,0.0412,0.0292,0.0136,0.0
+Timur,jenuh,0.035,0.0358,0.0,0.0,0.0
+Timur,lenggang,0.0829,0.0942,0.0773,,0.0
+Timur,normal,0.0457,0.0517,0.0398,0.0255,0.0
+Timur,padat,0.0372,0.0394,0.0279,0.0114,0.0
+Utara,jenuh,0.0357,0.0371,0.0,0.0,0.0
+Utara,lenggang,0.0806,0.0906,0.0749,,0.0
+Utara,normal,0.0423,0.0466,0.0365,0.0188,0.0
+Utara,padat,0.0367,0.0387,0.0271,0.014,0.0

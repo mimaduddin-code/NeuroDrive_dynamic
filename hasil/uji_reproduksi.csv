@@ -1,0 +1,133 @@
+tahap,besaran,asli,tulis_ulang,selisih_maks,toleransi,satuan,status,sumber_asli,berkas
+I,rekaman mentah,30191,30191,0.0,0.0,,sama,"naskah v8, Monitoring",uji_reproduksi_tahap1.csv
+I,rekaman bersih,30177,30177,0.0,0.0,,sama,"naskah v8, Monitoring",uji_reproduksi_tahap1.csv
+I,hari dengan V_f malam (min lengan),112,112,0.0,0.0,,sama,"naskah v8, Monitoring",uji_reproduksi_tahap1.csv
+I,proksi tundaan_s (30.177 rekaman),"larik (30177,), rerata 137.936","larik (30177,), rerata 137.936",0.0,0.0,,sama,proksi_per_rekaman_20261209_v2.csv,uji_reproduksi_tahap1.csv
+I,proksi antrean_m (30.177 rekaman),"larik (30177,), rerata 157.588","larik (30177,), rerata 157.588",0.0,0.0,,sama,proksi_per_rekaman_20261209_v2.csv,uji_reproduksi_tahap1.csv
+I,proksi delta (30.177 rekaman),"larik (30177,), rerata 2.49961","larik (30177,), rerata 2.49961",0.0,0.0,,sama,proksi_per_rekaman_20261209_v2.csv,uji_reproduksi_tahap1.csv
+I,proksi rho (30.177 rekaman),"larik (30177,), rerata 0.635548","larik (30177,), rerata 0.635548",0.0,0.0,,sama,proksi_per_rekaman_20261209_v2.csv,uji_reproduksi_tahap1.csv
+I,proksi vol_inversi_antrean_kend (30.177 rekaman),"larik (30177,), rerata 3390.11","larik (30177,), rerata 3390.11",0.0,0.0,,sama,proksi_per_rekaman_20261209_v2.csv,uji_reproduksi_tahap1.csv
+I,kelas: rekaman berbeda,0,0,0.0,0.0,,sama,proksi_per_rekaman_20261209_v2.csv,uji_reproduksi_tahap1.csv
+I,ambang delta Barat padat,3.04,3.04,0.0,0.0,,sama,README langkah 04,uji_reproduksi_tahap1.csv
+I,ambang delta Barat jenuh,4.88,4.88,0.0,0.0,,sama,README langkah 04,uji_reproduksi_tahap1.csv
+I,target per lengan x kelas (Tabel 3),"larik (16, 14), rerata 511.912","larik (16, 14), rerata 511.912",0.0010000000000331,0.0011,,dalam toleransi,target ..._v3.csv (pembulatan 3 desimal),uji_reproduksi_tahap1.csv
+I,kelas menurut hujan (Gambar 3E),"larik (8, 9), rerata 486.88","larik (8, 9), rerata 486.88",0.0,0.0,,sama,kelas_menurut_hujan_..._v3.csv,uji_reproduksi_tahap1.csv
+I,set sintetis: maks|beda| numerik 20 replikasi,0,0,0.0,0.0,,sama,sintesis20_rekaman_20261214.npz,uji_reproduksi_tahap1.csv
+I,set sintetis: kelas berbeda,0,0,0.0,0.0,,sama,sintesis20_rekaman_20261214.npz,uji_reproduksi_tahap1.csv
+II,desain LHS800: selisih numerik,0,0,0.0,0.0001,,sama,desain_lhs800_seed20261209.csv,uji_reproduksi_tahap2.csv
+II,desain LHS800: pelanggaran D4,0,0,0.0,0.0,,sama,README kampanye_lhs800,uji_reproduksi_tahap2.csv
+II,desain LHS800: titik P1 = 1,80,80,0.0,0.0,,sama,README kampanye_lhs800,uji_reproduksi_tahap2.csv
+II,uji kering COM: rekaman terbaca sebagai data latih,1,1,0.0,0.0,,sama,format hasil_lhs800.jsonl,uji_reproduksi_tahap2.csv
+II,uji kering COM: P7 dikirim sebagai pecahan,0.065094,0.065094,0.0,0.0,,sama,neurodrivez3 config.py,uji_reproduksi_tahap2.csv
+II,run VISSIM II_l06_l07_LHS800_800run,800,800,0.0,0.0,,sama,log_kampanye.txt,uji_reproduksi_tahap2.csv
+II,run VISSIM II_putaran1_verifikasi_40run,40,40,0.0,0.0,,sama,log_kampanye.txt,uji_reproduksi_tahap2.csv
+II,run VISSIM III_B2_B300_1200run,1200,1200,0.0,0.0,,sama,log_kampanye.txt,uji_reproduksi_tahap2.csv
+II,run VISSIM IV_l13_putaran2_100run,100,100,0.0,0.0,,sama,log_kampanye.txt,uji_reproduksi_tahap2.csv
+II,run VISSIM IV_l13_putaran3_60run,60,60,0.0,0.0,,sama,log_kampanye.txt,uji_reproduksi_tahap2.csv
+II,run VISSIM total,2200,2200,0.0,0.0,,sama,naskah v8,uji_reproduksi_tahap2.csv
+II,data latih: jumlah titik,800,800,0.0,0.0,,sama,data_latih_dan_kelas_800titik_20261209.csv,uji_reproduksi_tahap2.csv
+II,"data latih: P, skala, d500, d50, q (12 keluaran)","larik (800, 26), rerata 81.4079","larik (800, 26), rerata 81.4079",5.684341886080803e-14,0.0,,sama,data_latih_dan_kelas_800titik_20261209.csv,uji_reproduksi_tahap2.csv
+II,R2 CV 14-8-1 per keluaran (12),"larik (12,), rerata 0.940392","larik (12,), rerata 0.940392",0.0,0.005,,sama,surrogate_kinerja_per_keluaran_800titik_20261209.csv,uji_reproduksi_tahap2.csv
+II,MAPE CV 14-8-1 per keluaran (12),"larik (12,), rerata 5.27085","larik (12,), rerata 5.27085",0.0,0.3,%,sama,surrogate_kinerja_per_keluaran_800titik_20261209.csv,uji_reproduksi_tahap2.csv
+II,RMSE_log CV per keluaran (12),"larik (12,), rerata 0.079025","larik (12,), rerata 0.079025",0.0,0.005,,sama,surrogate_kinerja_per_keluaran_800titik_20261209.csv,uji_reproduksi_tahap2.csv
+II,"R2 CV banding arsitektur d500 (14-16-1, 14-16-8-1, 14-8-1)","larik (3,), rerata 0.977","larik (3,), rerata 0.977",0.0,0.005,,sama,surrogate_banding_arsitektur_800titik_20261209.csv; naskah Surrogate Performance,uji_reproduksi_tahap2.csv
+II,"R2 CV banding arsitektur q (14-16-1, 14-16-8-1, 14-8-1)","larik (3,), rerata 0.987","larik (3,), rerata 0.987",0.0,0.005,,sama,surrogate_banding_arsitektur_800titik_20261209.csv; naskah Surrogate Performance,uji_reproduksi_tahap2.csv
+II,"R2 CV banding arsitektur d50 (14-16-1, 14-16-8-1, 14-8-1)","larik (3,), rerata 0.829","larik (3,), rerata 0.829",0.0,0.005,,sama,surrogate_banding_arsitektur_800titik_20261209.csv; naskah Surrogate Performance,uji_reproduksi_tahap2.csv
+II,kurva belajar MAPE (jenis x n_latih),"larik (12,), rerata 14.0303","larik (12,), rerata 14.0303",0.0,0.8999999999999999,%,sama,surrogate_kurva_belajar_800titik_20261209.csv (toleransi 3x: 3 pembagian),uji_reproduksi_tahap2.csv
+II,jumlah bobot 14-8-1 / 14-16-8-1,"larik (2,), rerata 257","larik (2,), rerata 257",0.0,0.0,,sama,naskah Surrogate Performance,uji_reproduksi_tahap2.csv
+II,rasio deteksi d* (16 varian),"larik (16,), rerata 1.46813","larik (16,), rerata 1.46813",0.0,0.05,,sama,identifiabilitas_dstar_laplace_800titik_20261209.csv; naskah Gambar 8,uji_reproduksi_tahap2.csv
+II,"kelas titik-lengan LHS (surrogate, theta tengah): label berbeda",0,0,0.0,10.0,,sama,data_latih_dan_kelas_800titik_20261209.csv,uji_reproduksi_tahap2.csv
+II,"titik-lengan per kelas (lenggang, normal, padat, jenuh)","larik (4,), rerata 800","larik (4,), rerata 800",0.0,10.0,,sama,naskah Tabel kelas,uji_reproduksi_tahap2.csv
+II,Sobol global ST (12 keluaran x 14 masukan),"larik (168,), rerata 0.0788738","larik (168,), rerata 0.0788738",0.0,0.02,,sama,sobol_global_800titik_20261209.csv,uji_reproduksi_tahap2.csv
+II,"ST permintaan lengan sendiri, tundaan lengan dan antrean","larik (2,), rerata 0.97","larik (2,), rerata 0.97",0.0,0.01,,sama,"naskah Parameter Influence (0,96 dan 0,98)",uji_reproduksi_tahap2.csv
+II,Sobol bersyarat kelas ST (sel bersama),"larik (390,), rerata 0.120932","larik (390,), rerata 0.120932",0.0,0.03,,sama,sobol_bersyarat_kelas_800titik_20261209.csv,uji_reproduksi_tahap2.csv
+II,"ST tundaan lengan: P1 lenggang; P6, P7, P10 padat dan jenuh (%)","larik (7,), rerata 38.1429","larik (7,), rerata 38.1429",0.0,3.0,%,sama,naskah Parameter Influence,uji_reproduksi_tahap2.csv
+II,efek P10 kuartil atas-bawah pada tundaan lengan (s),"larik (4,), rerata 61.7","larik (4,), rerata 61.7",0.0,5.0,s,sama,naskah Tabel silang,uji_reproduksi_tahap2.csv
+II,"R2 d* pada ln tundaan lengan, kelas padat (min, maks)","larik (2,), rerata 0.47","larik (2,), rerata 0.47",0.0,0.03,,sama,naskah Tabel kelas,uji_reproduksi_tahap2.csv
+II,PRCC VISSIM per kelas (semua sel),"larik (165,), rerata 0.195967","larik (165,), rerata 0.195967",0.0,0.02,,sama,prcc_vissim_per_kelas_800titik_20261209.csv,uji_reproduksi_tahap2.csv
+II,"PRCC padat tundaan lengan P1, P6, P7, P8, P9, P10","larik (6,), rerata 0.64","larik (6,), rerata 0.64",0.0,0.02,,sama,naskah Cross-check (155 titik-lengan),uji_reproduksi_tahap2.csv
+II,Olden relatif (%),"larik (168,), rerata 6.32151","larik (168,), rerata 6.32151",0.0,3.0,%,sama,bobot_olden_800titik_20261209.csv,uji_reproduksi_tahap2.csv
+II,uji silang asli: efek nyata dan arah sama,"larik (2,), rerata 72.5","larik (2,), rerata 72.5",0.0,0.0,,sama,uji_silang_surrogate_vissim_800titik_20261209.csv; naskah 70 dari 75,uji_reproduksi_tahap2.csv
+II,uji silang tulis ulang: efek nyata dan arah sama,"larik (2,), rerata 72.5","larik (2,), rerata 72.5",0.0,2.0,,sama,naskah 70 dari 75,uji_reproduksi_tahap2.csv
+II,"Spearman |PRCC| lawan ST, 3 keluaran x 4 kelas (min, maks), tabel dibulatkan","larik (2,), rerata 0.84","larik (2,), rerata 0.84",0.0,0.005,,sama,naskah v8 Cross-check,uji_reproduksi_tahap2.csv
+II,"Spearman |PRCC| lawan ST, 3 keluaran x 4 kelas (min, maks), nilai penuh","larik (2,), rerata 0.85","larik (2,), rerata 0.85",0.0,0.005,,sama,naskah v9 Cross-check,uji_reproduksi_tahap2.csv
+II,verifikasi 40 run: rerata lima benih (96 sel),"larik (96,), rerata 123.771","larik (96,), rerata 123.771",5.684341886080803e-14,0.0,,sama,verifikasi_ringkas_per_skenario_20261211.csv,uji_reproduksi_tahap2.csv
+II,verifikasi 40 run: galat surrogate (96 sel),"larik (96,), rerata -0.0408396","larik (96,), rerata -0.0408396",9.714451465470121e-17,1e-09,,sama,verifikasi_ringkas_per_skenario_20261211.csv,uji_reproduksi_tahap2.csv
+II,"Tabel verifikasi M0: d500, q, d50 (min-maks, %)","larik (6,), rerata 8.68333","larik (6,), rerata 8.68333",0.0,0.05,%,sama,naskah Tabel verifikasi,uji_reproduksi_tahap2.csv
+II,"Tabel verifikasi M1: d500, q, d50 (min-maks, %)","larik (6,), rerata 15.5333","larik (6,), rerata 15.5333",0.0,0.05,%,sama,naskah Tabel verifikasi,uji_reproduksi_tahap2.csv
+II,"CV benih median d500, q, d50 (%)","larik (3,), rerata 8.13333","larik (3,), rerata 8.13333",0.0,0.05,%,sama,naskah Tabel verifikasi,uji_reproduksi_tahap2.csv
+II,putaran 1: J bagian data pada kandidat M0 (fungsi biaya disusun ulang),143.1,143.7,0.5999999999999943,1.0,,dalam toleransi,ringkasan_kalibrasi_cepat_800titik_20261210.csv (J_data),uji_reproduksi_tahap2.csv
+II,putaran 1: J total pada kandidat M0 (bagian prior permintaan tidak dapat disusun ulang),167.76,160.13,7.6299999999999955,0.0,,berbeda,kandidat_prediksi_surrogate_800titik_20261210.csv,uji_reproduksi_tahap2.csv
+II,putaran 1: J total pada kandidat M1 (bagian prior permintaan tidak dapat disusun ulang),118.23,97.71,20.52000000000001,0.0,,berbeda,kandidat_prediksi_surrogate_800titik_20261210.csv,uji_reproduksi_tahap2.csv
+II,surrogate 840: jumlah run latih,840,840,0.0,0.0,,sama,sel notebook 40,uji_reproduksi_tahap2_jangkar.csv
+II,surrogate 840: bobot W1 sama dengan surrogate840_ulang.pkl,0,0,0.0,0.0,,sama,surrogate840_ulang.pkl (sel 40),uji_reproduksi_tahap2_jangkar.csv
+II,"target set sintetis 06-21 (tundaan, antrean, volume)","larik (16, 3), rerata 1406.67","larik (16, 3), rerata 1406.67",2.273736754432321e-13,1e-06,,sama,jangkar_permintaan_set_sintetis_siang0621_20261211.csv,uji_reproduksi_tahap2_jangkar.csv
+II,volume jangkar normal-jenuh (12 sel): selisih relatif maks (%),0,0.63588,0.6358798786858078,1.0,%,dalam toleransi,ketersediaan_jangkar_3target_siang0621_20261211.csv; surrogate 840 akun Team tidak tersimpan,uji_reproduksi_tahap2_jangkar.csv
+II,volume jangkar lenggang (4 sel): selisih relatif maks (%),0,41.3921,41.39209262160224,1.0,%,berbeda,ketersediaan_jangkar_3target_siang0621_20261211.csv; permukaan biaya lenggang datar,uji_reproduksi_tahap2_jangkar.csv
+II,rentang volume jangkar lenggang-jenuh per lengan,"larik (8,), rerata 2373.88","larik (8,), rerata 2462.5",477.0,120.0,kend/jam,berbeda,naskah Demand Anchor,uji_reproduksi_tahap2_jangkar.csv
+II,target tundaan di dalam pita theta (16 sel),"larik (16,), rerata 0.8125","larik (16,), rerata 0.75",1.0,0.0,,berbeda,ketersediaan_jangkar_3target_siang0621_20261211.csv,uji_reproduksi_tahap2_jangkar.csv
+II,|z| maksimum kemiringan theta terhadap ln delta (normal-jenuh),0.34,0.31,0.03,0.3,,dalam toleransi,"naskah Demand Anchor (|z| <= 0,34)",uji_reproduksi_tahap2_jangkar.csv
+II,"sd ln delta akibat theta (lenggang, normal, padat, jenuh)","larik (4,), rerata 0.34125","larik (4,), rerata 0.345",0.0169999999999999,0.05,,dalam toleransi,"kondisi_dari_perilaku_sobol_jangkar_siang0621_20261211.csv; naskah 0,07 dan 0,37-0,50",uji_reproduksi_tahap2_jangkar.csv
+II,ST ln delta per kelas x parameter (40),"larik (40,), rerata 0.113466","larik (40,), rerata 0.114213",0.2004406061765413,0.05,,berbeda,kondisi_dari_perilaku_sobol_jangkar_siang0621_20261211.csv,uji_reproduksi_tahap2_jangkar.csv
+III,desain B300: run,1200,1200,0.0,0.0,,sama,README kampanye_profilB300_20261211,uji_reproduksi_tahap3.csv
+III,desain B300: set,300,300,0.0,0.0,,sama,README kampanye_profilB300_20261211,uji_reproduksi_tahap3.csv
+III,"desain B300: set per nilai P1 (min, maks)","larik (2,), rerata 30","larik (2,), rerata 30",0.0,0.0,,sama,README kampanye_profilB300_20261211,uji_reproduksi_tahap3.csv
+III,desain B300: pelanggaran D4,0,0,0.0,0.0,,sama,README kampanye_profilB300_20261211,uji_reproduksi_tahap3.csv
+III,desain B300: theta sama di empat kelas,1,1,0.0,0.0,,sama,README kampanye_profilB300_20261211,uji_reproduksi_tahap3.csv
+III,desain B300: permintaan naik lenggang->jenuh,1,1,0.0,0.0,,sama,README kampanye_profilB300_20261211,uji_reproduksi_tahap3.csv
+III,"desain B300: benih 1001..1300, satu per set",1,1,0.0,0.0,,sama,README kampanye_profilB300_20261211,uji_reproduksi_tahap3.csv
+III,desain B300: di dalam rentang LHS,1,1,0.0,0.0,,sama,README kampanye_profilB300_20261211,uji_reproduksi_tahap3.csv
+III,"B300: desain di jsonl = berkas desain (P, skala, benih)","larik (1200, 15), rerata 103.917","larik (1200, 15), rerata 103.917",0.0,0.0,,sama,desain_profilB_300set_20261211.csv,uji_reproduksi_tahap3.csv
+III,B300: benih yang dipakai VISSIM = benih desain,0,0,0.0,0.0,,sama,hasil_profilB.jsonl,uji_reproduksi_tahap3.csv
+III,B300: set lengkap 4 kelas,300,300,0.0,0.0,,sama,hasil_profilB.jsonl,uji_reproduksi_tahap3.csv
+III,kurva belajar pembaca: R2 CV bersama dan per kelas (5 ukuran x 22),"larik (5, 22), rerata 0.096151","larik (5, 22), rerata 0.096151",9.714451465470121e-17,0.005,,sama,pembaca_B_akhir_kurva_belajar_20261213.csv,uji_reproduksi_tahap3.csv
+III,"alpha terpilih (bersama, per kelas) sama",1,1,0.0,0.0,,sama,pembaca_B_akhir_kurva_belajar_20261213.csv,uji_reproduksi_tahap3.csv
+III,"R2 CV pembaca per kelas P1, P6, P7, P10 (300 set)","larik (4,), rerata 0.225","larik (4,), rerata 0.225",0.0,0.005,,sama,naskah Bayesian Calibration and Concept B,uji_reproduksi_tahap3.csv
+III,kappa d50 per lengan (dihitung ulang dari posterior M2 putaran 2),"larik (4,), rerata 1.54767","larik (4,), rerata 1.54767",2.220446049250313e-16,0.01,,sama,B5_akhir_kappa_d50_M2P1diskret_20261213.csv,uji_reproduksi_tahap3.csv
+III,"kappa d50 Barat, Utara, Timur, Selatan","larik (4,), rerata 1.55","larik (4,), rerata 1.55",0.0,0.005,,sama,README B5_akhir_20261213,uji_reproduksi_tahap3.csv
+III,theta_B per kelas (40 nilai),"larik (40,), rerata 37.7195","larik (40,), rerata 37.7195",3.552713678800501e-15,3.5,,sama,B5_akhir_thetaB_per_kelas_20261213.csv,uji_reproduksi_tahap3.csv
+III,sd antarlipatan pembaca per kelas (40 nilai),"larik (40,), rerata 2.85537","larik (40,), rerata 2.85537",1.3322676295501878e-14,0.05,,sama,B5_akhir_thetaB_per_kelas_20261213.csv,uji_reproduksi_tahap3.csv
+III,theta_B bersama (10 nilai),"larik (10,), rerata 35.3888","larik (10,), rerata 35.3888",2.8421709430404014e-14,3.5,,sama,B5_akhir_thetaB_bersama_20261213.csv,uji_reproduksi_tahap3.csv
+III,theta_B P1 (lenggang..jenuh),"larik (4,), rerata 3.225","larik (4,), rerata 3.225",0.0,0.05,,sama,naskah Tabel theta,uji_reproduksi_tahap3.csv
+III,theta_B P6 (s),"larik (4,), rerata 1.52","larik (4,), rerata 1.52",0.0,0.005,,sama,naskah Tabel theta,uji_reproduksi_tahap3.csv
+III,theta_B P7 (%),"larik (4,), rerata 5.55","larik (4,), rerata 5.55",0.0,0.05,,sama,naskah Tabel theta,uji_reproduksi_tahap3.csv
+III,theta_B P10,"larik (4,), rerata 2.785","larik (4,), rerata 2.785",0.0,0.005,,sama,naskah Tabel theta,uji_reproduksi_tahap3.csv
+IV,surrogate 2140: jumlah run latih,2140,2140,0.0,0.0,,sama,naskah v8 (2.140 run),nuts_ulang/uji_reproduksi_tahap4.csv
+IV,surrogate 2140: bobot W1 latih ulang (12 keluaran),"larik (12, 5, 14, 8), rerata -0.0181447","larik (12, 5, 14, 8), rerata -0.0181447",4.011600527320525e-07,1e-06,,dalam toleransi,surrogate2140_bobot_20261214.npz,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,"surrogate 2140: R2, MAPE, RMSE_log CV (12 keluaran)","larik (12, 3), rerata 2.468","larik (12, 3), rerata 2.468",1.1102230246251563e-16,0.005,,sama,surrogate2140_cv_20261213.csv,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,"R2 CV 2140: d500, q, d50 (min, maks)","larik (6,), rerata 0.948167","larik (6,), rerata 0.948167",0.0,0.0015,,sama,naskah Surrogate Performance,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,NUTS ulang M2: median ln_eta (dalam 1 galat MC),0,1.28004e-05,1.280039511916538e-05,1.0,,dalam toleransi,posterior_putaran3 npz,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,NUTS ulang M2: median gamma (dalam 1 galat MC),0,4.72579e-05,4.725786447524688e-05,1.0,,dalam toleransi,posterior_putaran3 npz,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,NUTS ulang M2: median lns (dalam 1 galat MC),0,8.08609e-05,8.086085658959928e-05,1.0,,dalam toleransi,posterior_putaran3 npz,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,NUTS ulang L: median ln_eta (dalam 1 galat MC),0,1.80706e-05,1.807057914145297e-05,1.0,,dalam toleransi,posterior_putaran3 npz,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,NUTS ulang L: median gamma (dalam 1 galat MC),0,7.23061e-05,7.230607465127893e-05,1.0,,dalam toleransi,posterior_putaran3 npz,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,NUTS ulang L: median lns (dalam 1 galat MC),0,0.000127995,0.0001279945853581,1.0,,dalam toleransi,posterior_putaran3 npz,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,NUTS ulang M0 strata 6: median ln_eta (dalam 1 galat MC),0,1.49894e-05,1.498943722005624e-05,1.0,,dalam toleransi,posterior_putaran3 npz,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,NUTS ulang M0 strata 6: median gamma (dalam 1 galat MC),0,3.1031e-05,3.1030994527033534e-05,1.0,,dalam toleransi,posterior_putaran3 npz,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,NUTS ulang M0 strata 6: median lns (dalam 1 galat MC),0,0.000144337,0.000144337451207,1.0,,dalam toleransi,posterior_putaran3 npz,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,NUTS ulang: P(P1 = j) M0 (9 strata),"larik (9,), rerata 0.111111","larik (9,), rerata 0.111111",0.0,0.03,,sama,posterior_putaran3_M0_strata npz,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,NUTS ulang M2: seluruh sampel identik dengan pickle asli,0,0,0.0,0.0,,sama,M2.pkl (float64),nuts_ulang/uji_reproduksi_tahap4.csv
+IV,NUTS ulang L: seluruh sampel identik dengan pickle asli,0,0,0.0,0.0,,sama,L.pkl (float64),nuts_ulang/uji_reproduksi_tahap4.csv
+IV,NUTS ulang M0: logZ sembilan strata identik dengan pickle asli,"larik (9, 3), rerata -61.666","larik (9, 3), rerata -61.666",0.0,0.0,,sama,M0_strata.pkl (float64),nuts_ulang/uji_reproduksi_tahap4.csv
+IV,P(P1 = 6 | y) M0,0.31,0.31,0.0,0.005,,sama,naskah Bayesian Calibration,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,"NUTS M0 sembilan strata: R-hat maks, ESS min, divergensi","larik (3,), rerata 297.668","larik (3,), rerata 297.668",0.0,0.5,,sama,"naskah (semua strata: R-hat <= 1,003; tanpa divergensi; ESS >= 892)",nuts_ulang/uji_reproduksi_tahap4.csv
+IV,NUTS L dan M2: divergensi (tidak dilaporkan di naskah v8),"larik (2,), rerata 26.5","larik (2,), rerata 26.5",0.0,0.0,,sama,posterior_putaran3 npz,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,"M0 strata 6: P6 median dan CrI 90 % (s); naskah menulis 2,65, nilai 2,6446","larik (3,), rerata 2.14333","larik (3,), rerata 2.14",0.0099999999999997,0.005,,berbeda,naskah Tabel theta,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,M0 strata 6: P7 median dan CrI 90 % (%),"larik (3,), rerata 7.97","larik (3,), rerata 7.97",0.0,0.005,,sama,"naskah (8,78; 5,25-9,88)",nuts_ulang/uji_reproduksi_tahap4.csv
+IV,"theta wakil M0: P1, P6, P7 per kelas","larik (12,), rerata 5.61281","larik (12,), rerata 5.61281",4.37099728856083e-07,0.0001,,dalam toleransi,theta_putaran3_20261214.npz (npz float32),nuts_ulang/uji_reproduksi_tahap4.csv
+IV,"theta wakil L: P1, P6, P7 per kelas","larik (12,), rerata 5.34723","larik (12,), rerata 5.34723",2.09110531557144e-07,0.0001,,dalam toleransi,theta_putaran3_20261214.npz (npz float32),nuts_ulang/uji_reproduksi_tahap4.csv
+IV,"theta wakil M2: P1, P6, P7 per kelas","larik (12,), rerata 5.27323","larik (12,), rerata 5.27323",3.676754847248276e-07,0.0001,,dalam toleransi,theta_putaran3_20261214.npz (npz float32),nuts_ulang/uji_reproduksi_tahap4.csv
+IV,"gamma median M0 campuran strata (min, maks)","larik (2,), rerata 1.3","larik (2,), rerata 1.3",0.0,0.005,,sama,"naskah (1,24-1,36)",nuts_ulang/uji_reproduksi_tahap4.csv
+IV,"WAIC, dWAIC, se (M0, L, M2)","larik (3, 3), rerata 27.017","larik (3, 3), rerata 27.017",0.0,0.0001,,sama,H0b_banding_model_WAIC_putaran3_20261214.csv (posterior npz float32),nuts_ulang/uji_reproduksi_tahap4.csv
+IV,dWAIC M0 dan M2 terhadap L (+- se),"larik (4,), rerata 3.625","larik (4,), rerata 3.625",0.0,0.05,,sama,"naskah H0b (5,2 +- 4,8; 1,9 +- 2,6)",nuts_ulang/uji_reproduksi_tahap4.csv
+IV,"kontras kelas - normal (p05, median, p95, P_positif)","larik (18, 4), rerata 0.170598","larik (18, 4), rerata 0.170598",4.440892098500626e-16,0.0001,,sama,H0b_kontras_acuan_normal_putaran3_20261214.csv (posterior npz float32),nuts_ulang/uji_reproduksi_tahap4.csv
+IV,triangulasi: z L dan z M2 (16 pasangan),"larik (16, 2), rerata -0.303053","larik (16, 2), rerata -0.303053",4.440892098500626e-16,0.0001,,sama,triangulasi_thetaA_thetaB_per_kelas_20261214.csv (posterior npz float32),nuts_ulang/uji_reproduksi_tahap4.csv
+IV,triangulasi: pasangan konsisten dengan L dan M2,15,15,0.0,0.0,,sama,naskah (15 dari 16),nuts_ulang/uji_reproduksi_tahap4.csv
+IV,triangulasi: z P10 kelas padat,2.11,2.11,0.0,0.005,,sama,"naskah (z = 2,11)",nuts_ulang/uji_reproduksi_tahap4.csv
+IV,"validasi 20 set: MAPE, R2, U median dan pita (9 baris)","larik (9, 6), rerata 5.14788","larik (9, 6), rerata 5.14788",3.552713678800501e-15,0.0001,,sama,langkah14_validasi_set_sintetis_tahapII_III_IV_20261214.csv (posterior npz float32),nuts_ulang/uji_reproduksi_tahap4.csv
+IV,validasi 20 set: lolos langkah 14 (9 baris),0/20 0/20 0/20 0/20 0/20 0/20 20/20 0/20 0/20,0/20 0/20 0/20 0/20 0/20 0/20 20/20 0/20 0/20,0.0,0.0,,sama,langkah14_validasi_set_sintetis_tahapII_III_IV_20261214.csv,nuts_ulang/uji_reproduksi_tahap4.csv
+IV,"validasi tundaan tahap II: MAPE, R2, U median","larik (3,), rerata 4.12067","larik (3,), rerata 4.12067",0.0,0.0005,,sama,naskah Validation (Tabel validasi),nuts_ulang/uji_reproduksi_tahap4.csv
+IV,"validasi tundaan tahap III: MAPE, R2, U median","larik (3,), rerata 9.63733","larik (3,), rerata 9.63733",0.0,0.0005,,sama,naskah Validation (Tabel validasi),nuts_ulang/uji_reproduksi_tahap4.csv
+IV,"validasi tundaan tahap IV: MAPE, R2, U median","larik (3,), rerata 2.59967","larik (3,), rerata 2.59967",0.0,0.0005,,sama,naskah Validation (Tabel validasi),nuts_ulang/uji_reproduksi_tahap4.csv
+IV,validasi tundaan tahap IV: lolos,20/20,20/20,0.0,0.0,,sama,naskah (20 dari 20),nuts_ulang/uji_reproduksi_tahap4.csv
+IV,"H0b VISSIM: MAPE, R2, U median (M0, L, M2 x tundaan, antrean)","larik (6, 3), rerata 3.72969","larik (6, 3), rerata 3.72969",1.7763568394002505e-15,0.0001,,sama,H0b_vissim_satu_vs_per_kelas_putaran3_20261214.csv (posterior npz float32),nuts_ulang/uji_reproduksi_tahap4.csv

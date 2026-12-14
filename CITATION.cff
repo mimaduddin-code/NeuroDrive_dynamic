@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the manuscript below."
+title: "NeuroDrive: code, data and reproduction tests (paper 2)"
+type: software
+authors:
+  - family-names: Kurnia
+    given-names: Aztri Yuli
+    orcid: "https://orcid.org/0009-0008-8798-1046"
+  - family-names: Arliansyah
+    given-names: Joni
+    orcid: "https://orcid.org/0009-0001-3210-7609"
+  - family-names: Kadarsa
+    given-names: Edi
+    orcid: "https://orcid.org/0000-0002-2166-0855"
+  - family-names: Imaduddin
+    given-names: Muhammad
+    orcid: "https://orcid.org/0000-0001-7255-0472"
+repository-code: "https://github.com/mimaduddin-code/NeuroDrive_dynamic"
+license:
+  - MIT
+  - CC-BY-4.0
+date-released: "2026-12-15"
+keywords:
+  - VISSIM
+  - Wiedemann 74
+  - microsimulation calibration
+  - neural network surrogate
+  - crowdsourced travel time
+  - heterogeneous traffic
+preferred-citation:
+  type: unpublished
+  title: "NeuroDrive: Dynamic Condition-Classified Calibration of VISSIM Driver Behaviour from Continuous Crowdsourced Travel Times"
+  authors:
+    - family-names: Kurnia
+      given-names: Aztri Yuli
+    - family-names: Arliansyah
+      given-names: Joni
+    - family-names: Kadarsa
+      given-names: Edi
+    - family-names: Imaduddin
+      given-names: Muhammad
+  year: 2026
+  notes: "Manuscript submitted to the Journal of Engineering and Technological Sciences (Institut Teknologi Bandung)."

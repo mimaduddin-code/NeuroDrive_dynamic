@@ -1,0 +1,12 @@
+[sama           ] surrogate 840: jumlah run latih: asli 840 | tulis ulang 840 | selisih 0
+[sama           ] surrogate 840: bobot W1 sama dengan surrogate840_ulang.pkl: asli 0 | tulis ulang 0 | selisih 0
+[sama           ] target set sintetis 06-21 (tundaan, antrean, volume): asli larik (16, 3), rerata 1406.67 | tulis ulang larik (16, 3), rerata 1406.67 | selisih 2.27e-13
+jangkar selesai 0 s
+[dalam toleransi] volume jangkar normal-jenuh (12 sel): selisih relatif maks (%): asli 0 | tulis ulang 0.63588 | selisih 0.636
+[berbeda        ] volume jangkar lenggang (4 sel): selisih relatif maks (%): asli 0 | tulis ulang 41.3921 | selisih 41.4
+[berbeda        ] rentang volume jangkar lenggang-jenuh per lengan: asli larik (8,), rerata 2373.88 | tulis ulang larik (8,), rerata 2462.5 | selisih 477
+[berbeda        ] target tundaan di dalam pita theta (16 sel): asli larik (16,), rerata 0.8125 | tulis ulang larik (16,), rerata 0.75 | selisih 1
+[dalam toleransi] |z| maksimum kemiringan theta terhadap ln delta (normal-jenuh): asli 0.34 | tulis ulang 0.31 | selisih 0.03
+[dalam toleransi] sd ln delta akibat theta (lenggang, normal, padat, jenuh): asli larik (4,), rerata 0.34125 | tulis ulang larik (4,), rerata 0.345 | selisih 0.017
+[berbeda        ] ST ln delta per kelas x parameter (40): asli larik (40,), rerata 0.113466 | tulis ulang larik (40,), rerata 0.114213 | selisih 0.2
+selesai jangkar dalam 2 s: {'berbeda': 4, 'sama': 3, 'dalam toleransi': 3}

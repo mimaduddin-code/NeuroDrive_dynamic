@@ -1,0 +1,12 @@
+# NeuroDrive (paper 2). Versi yang dipakai saat uji reproduksi 14 Des 2026 (Python 3.13).
+# Tahap I hanya butuh numpy dan pandas (juga lolos di Python 3.10 / numpy 2.2 / pandas 2.3).
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1          # tahap II-IV (LHS, Sobol, PRCC, optimasi, statistik)
+scikit-learn==1.9.1    # surrogate MLP dan pembaca konsep B; versi lain dapat menggeser hasil L-BFGS di digit akhir
+joblib==1.6.0
+# Hanya bila menjalankan ulang NUTS putaran 3 (NDD_NUTS=1):
+jax==0.12.1
+numpyro==0.22.0
+# Hanya di Windows dengan VISSIM 8 untuk menjalankan kampanye baru (runner COM):
+# pywin32

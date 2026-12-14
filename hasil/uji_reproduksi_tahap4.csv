@@ -1,0 +1,25 @@
+tahap,besaran,asli,tulis_ulang,selisih_maks,toleransi,satuan,status,sumber_asli
+IV,surrogate 2140: jumlah run latih,2140,2140,0.0,0.0,,sama,naskah v8 (2.140 run)
+IV,"R2 CV 2140: d500, q, d50 (min, maks)","larik (6,), rerata 0.948167","larik (6,), rerata 0.948167",0.0,0.0015,,sama,naskah Surrogate Performance
+IV,P(P1 = 6 | y) M0,0.31,0.31,0.0,0.005,,sama,naskah Bayesian Calibration
+IV,"NUTS M0 sembilan strata: R-hat maks, ESS min, divergensi","larik (3,), rerata 297.668","larik (3,), rerata 297.668",0.0,0.5,,sama,"naskah (semua strata: R-hat <= 1,003; tanpa divergensi; ESS >= 892)"
+IV,NUTS L dan M2: divergensi (tidak dilaporkan di naskah v8),"larik (2,), rerata 26.5","larik (2,), rerata 26.5",0.0,0.0,,sama,posterior_putaran3 npz
+IV,"M0 strata 6: P6 median dan CrI 90 % (s); naskah menulis 2,65, nilai 2,6446","larik (3,), rerata 2.14333","larik (3,), rerata 2.14",0.009999999999999787,0.005,,berbeda,naskah Tabel theta
+IV,M0 strata 6: P7 median dan CrI 90 % (%),"larik (3,), rerata 7.97","larik (3,), rerata 7.97",0.0,0.005,,sama,"naskah (8,78; 5,25-9,88)"
+IV,"theta wakil M0: P1, P6, P7 per kelas","larik (12,), rerata 5.61281","larik (12,), rerata 5.61281",0.0,0.0001,,sama,theta_putaran3_20261214.npz (npz float32)
+IV,"theta wakil L: P1, P6, P7 per kelas","larik (12,), rerata 5.34723","larik (12,), rerata 5.34723",4.76837158203125e-07,0.0001,,dalam toleransi,theta_putaran3_20261214.npz (npz float32)
+IV,"theta wakil M2: P1, P6, P7 per kelas","larik (12,), rerata 5.27323","larik (12,), rerata 5.27323",9.5367431640625e-07,0.0001,,dalam toleransi,theta_putaran3_20261214.npz (npz float32)
+IV,"gamma median M0 campuran strata (min, maks)","larik (2,), rerata 1.3","larik (2,), rerata 1.3",1.4305114648394124e-08,0.005,,dalam toleransi,"naskah (1,24-1,36)"
+IV,"WAIC, dWAIC, se (M0, L, M2)","larik (3, 3), rerata 27.017","larik (3, 3), rerata 27.017",2.1567699775459914e-05,0.0001,,dalam toleransi,H0b_banding_model_WAIC_putaran3_20261214.csv (posterior npz float32)
+IV,dWAIC M0 dan M2 terhadap L (+- se),"larik (4,), rerata 3.625","larik (4,), rerata 3.625",0.0,0.05,,sama,"naskah H0b (5,2 +- 4,8; 1,9 +- 2,6)"
+IV,"kontras kelas - normal (p05, median, p95, P_positif)","larik (18, 4), rerata 0.170598","larik (18, 4), rerata 0.170598",8.624609533214311e-07,0.0001,,dalam toleransi,H0b_kontras_acuan_normal_putaran3_20261214.csv (posterior npz float32)
+IV,triangulasi: z L dan z M2 (16 pasangan),"larik (16, 2), rerata -0.303053","larik (16, 2), rerata -0.303053",1.5330930456247671e-06,0.0001,,dalam toleransi,triangulasi_thetaA_thetaB_per_kelas_20261214.csv (posterior npz float32)
+IV,triangulasi: pasangan konsisten dengan L dan M2,15,15,0.0,0.0,,sama,naskah (15 dari 16)
+IV,triangulasi: z P10 kelas padat,2.11,2.11,0.0,0.005,,sama,"naskah (z = 2,11)"
+IV,"validasi 20 set: MAPE, R2, U median dan pita (9 baris)","larik (9, 6), rerata 5.14788","larik (9, 6), rerata 5.14788",1.2016262985525827e-05,0.0001,,dalam toleransi,langkah14_validasi_set_sintetis_tahapII_III_IV_20261214.csv (posterior npz float32)
+IV,validasi 20 set: lolos langkah 14 (9 baris),0/20 0/20 0/20 0/20 0/20 0/20 20/20 0/20 0/20,0/20 0/20 0/20 0/20 0/20 0/20 20/20 0/20 0/20,0.0,0.0,,sama,langkah14_validasi_set_sintetis_tahapII_III_IV_20261214.csv
+IV,"validasi tundaan tahap II: MAPE, R2, U median","larik (3,), rerata 4.12067","larik (3,), rerata 4.12067",0.0,0.0005,,sama,naskah Validation (Tabel validasi)
+IV,"validasi tundaan tahap III: MAPE, R2, U median","larik (3,), rerata 9.63733","larik (3,), rerata 9.63733",0.0,0.0005,,sama,naskah Validation (Tabel validasi)
+IV,"validasi tundaan tahap IV: MAPE, R2, U median","larik (3,), rerata 2.59967","larik (3,), rerata 2.59967",0.0,0.0005,,sama,naskah Validation (Tabel validasi)
+IV,validasi tundaan tahap IV: lolos,20/20,20/20,0.0,0.0,,sama,naskah (20 dari 20)
+IV,"H0b VISSIM: MAPE, R2, U median (M0, L, M2 x tundaan, antrean)","larik (6, 3), rerata 3.72969","larik (6, 3), rerata 3.72969",4.832230898088596e-06,0.0001,,dalam toleransi,H0b_vissim_satu_vs_per_kelas_putaran3_20261214.csv (posterior npz float32)

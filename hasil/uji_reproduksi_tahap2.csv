@@ -1,0 +1,46 @@
+tahap,besaran,asli,tulis_ulang,selisih_maks,toleransi,satuan,status,sumber_asli
+II,desain LHS800: selisih numerik,0,0,0.0,0.0001,,sama,desain_lhs800_seed20261209.csv
+II,desain LHS800: pelanggaran D4,0,0,0.0,0.0,,sama,README kampanye_lhs800
+II,desain LHS800: titik P1 = 1,80,80,0.0,0.0,,sama,README kampanye_lhs800
+II,uji kering COM: rekaman terbaca sebagai data latih,1,1,0.0,0.0,,sama,format hasil_lhs800.jsonl
+II,uji kering COM: P7 dikirim sebagai pecahan,0.065094,0.065094,0.0,0.0,,sama,neurodrivez3 config.py
+II,run VISSIM II_l06_l07_LHS800_800run,800,800,0.0,0.0,,sama,log_kampanye.txt
+II,run VISSIM II_putaran1_verifikasi_40run,40,40,0.0,0.0,,sama,log_kampanye.txt
+II,run VISSIM III_B2_B300_1200run,1200,1200,0.0,0.0,,sama,log_kampanye.txt
+II,run VISSIM IV_l13_putaran2_100run,100,100,0.0,0.0,,sama,log_kampanye.txt
+II,run VISSIM IV_l13_putaran3_60run,60,60,0.0,0.0,,sama,log_kampanye.txt
+II,run VISSIM total,2200,2200,0.0,0.0,,sama,naskah v8
+II,data latih: jumlah titik,800,800,0.0,0.0,,sama,data_latih_dan_kelas_800titik_20261209.csv
+II,"data latih: P, skala, d500, d50, q (12 keluaran)","larik (800, 26), rerata 81.4079","larik (800, 26), rerata 81.4079",5.684341886080802e-14,0.0,,sama,data_latih_dan_kelas_800titik_20261209.csv
+II,R2 CV 14-8-1 per keluaran (12),"larik (12,), rerata 0.940392","larik (12,), rerata 0.940392",0.0,0.005,,sama,surrogate_kinerja_per_keluaran_800titik_20261209.csv
+II,MAPE CV 14-8-1 per keluaran (12),"larik (12,), rerata 5.27085","larik (12,), rerata 5.27085",0.0,0.3,%,sama,surrogate_kinerja_per_keluaran_800titik_20261209.csv
+II,RMSE_log CV per keluaran (12),"larik (12,), rerata 0.079025","larik (12,), rerata 0.079025",0.0,0.005,,sama,surrogate_kinerja_per_keluaran_800titik_20261209.csv
+II,"R2 CV banding arsitektur d500 (14-16-1, 14-16-8-1, 14-8-1)","larik (3,), rerata 0.977","larik (3,), rerata 0.977",0.0,0.005,,sama,surrogate_banding_arsitektur_800titik_20261209.csv; naskah Surrogate Performance
+II,"R2 CV banding arsitektur q (14-16-1, 14-16-8-1, 14-8-1)","larik (3,), rerata 0.987","larik (3,), rerata 0.987",0.0,0.005,,sama,surrogate_banding_arsitektur_800titik_20261209.csv; naskah Surrogate Performance
+II,"R2 CV banding arsitektur d50 (14-16-1, 14-16-8-1, 14-8-1)","larik (3,), rerata 0.829","larik (3,), rerata 0.829",0.0,0.005,,sama,surrogate_banding_arsitektur_800titik_20261209.csv; naskah Surrogate Performance
+II,kurva belajar MAPE (jenis x n_latih),"larik (12,), rerata 14.0303","larik (12,), rerata 14.0303",0.0,0.8999999999999999,%,sama,surrogate_kurva_belajar_800titik_20261209.csv (toleransi 3x: 3 pembagian)
+II,jumlah bobot 14-8-1 / 14-16-8-1,"larik (2,), rerata 257","larik (2,), rerata 257",0.0,0.0,,sama,naskah Surrogate Performance
+II,rasio deteksi d* (16 varian),"larik (16,), rerata 1.46813","larik (16,), rerata 1.46813",0.0,0.05,,sama,identifiabilitas_dstar_laplace_800titik_20261209.csv; naskah Gambar 8
+II,"kelas titik-lengan LHS (surrogate, theta tengah): label berbeda",0,0,0.0,10.0,,sama,data_latih_dan_kelas_800titik_20261209.csv
+II,"titik-lengan per kelas (lenggang, normal, padat, jenuh)","larik (4,), rerata 800","larik (4,), rerata 800",0.0,10.0,,sama,naskah Tabel kelas
+II,Sobol global ST (12 keluaran x 14 masukan),"larik (168,), rerata 0.0788738","larik (168,), rerata 0.0788738",0.0,0.02,,sama,sobol_global_800titik_20261209.csv
+II,"ST permintaan lengan sendiri, tundaan lengan dan antrean","larik (2,), rerata 0.97","larik (2,), rerata 0.97",0.0,0.01,,sama,"naskah Parameter Influence (0,96 dan 0,98)"
+II,Sobol bersyarat kelas ST (sel bersama),"larik (390,), rerata 0.120932","larik (390,), rerata 0.120932",0.0,0.03,,sama,sobol_bersyarat_kelas_800titik_20261209.csv
+II,"ST tundaan lengan: P1 lenggang; P6, P7, P10 padat dan jenuh (%)","larik (7,), rerata 38.1429","larik (7,), rerata 38.1429",0.0,3.0,%,sama,naskah Parameter Influence
+II,efek P10 kuartil atas-bawah pada tundaan lengan (s),"larik (4,), rerata 61.7","larik (4,), rerata 61.7",0.0,5.0,s,sama,naskah Tabel silang
+II,"R2 d* pada ln tundaan lengan, kelas padat (min, maks)","larik (2,), rerata 0.47","larik (2,), rerata 0.47",0.0,0.03,,sama,naskah Tabel kelas
+II,PRCC VISSIM per kelas (semua sel),"larik (165,), rerata 0.195967","larik (165,), rerata 0.195967",0.0,0.02,,sama,prcc_vissim_per_kelas_800titik_20261209.csv
+II,"PRCC padat tundaan lengan P1, P6, P7, P8, P9, P10","larik (6,), rerata 0.64","larik (6,), rerata 0.64",0.0,0.02,,sama,naskah Cross-check (155 titik-lengan)
+II,Olden relatif (%),"larik (168,), rerata 6.32151","larik (168,), rerata 6.32151",0.0,3.0,%,sama,bobot_olden_800titik_20261209.csv
+II,uji silang asli: efek nyata dan arah sama,"larik (2,), rerata 72.5","larik (2,), rerata 72.5",0.0,0.0,,sama,uji_silang_surrogate_vissim_800titik_20261209.csv; naskah 70 dari 75
+II,uji silang tulis ulang: efek nyata dan arah sama,"larik (2,), rerata 72.5","larik (2,), rerata 72.5",0.0,2.0,,sama,naskah 70 dari 75
+II,"Spearman |PRCC| lawan ST, 3 keluaran x 4 kelas (min, maks), tabel dibulatkan","larik (2,), rerata 0.84","larik (2,), rerata 0.84",0.0,0.005,,sama,naskah v8 Cross-check
+II,"Spearman |PRCC| lawan ST, 3 keluaran x 4 kelas (min, maks), nilai penuh","larik (2,), rerata 0.85","larik (2,), rerata 0.85",0.0,0.005,,sama,naskah v9 Cross-check
+II,verifikasi 40 run: rerata lima benih (96 sel),"larik (96,), rerata 123.771","larik (96,), rerata 123.771",5.684341886080802e-14,0.0,,sama,verifikasi_ringkas_per_skenario_20261211.csv
+II,verifikasi 40 run: galat surrogate (96 sel),"larik (96,), rerata -0.0408396","larik (96,), rerata -0.0408396",9.71445146547012e-17,1e-09,,sama,verifikasi_ringkas_per_skenario_20261211.csv
+II,"Tabel verifikasi M0: d500, q, d50 (min-maks, %)","larik (6,), rerata 8.68333","larik (6,), rerata 8.68333",0.0,0.05,%,sama,naskah Tabel verifikasi
+II,"Tabel verifikasi M1: d500, q, d50 (min-maks, %)","larik (6,), rerata 15.5333","larik (6,), rerata 15.5333",0.0,0.05,%,sama,naskah Tabel verifikasi
+II,"CV benih median d500, q, d50 (%)","larik (3,), rerata 8.13333","larik (3,), rerata 8.13333",0.0,0.05,%,sama,naskah Tabel verifikasi
+II,putaran 1: J bagian data pada kandidat M0 (fungsi biaya disusun ulang),143.1,143.7,0.5999999999999943,1.0,,dalam toleransi,ringkasan_kalibrasi_cepat_800titik_20261210.csv (J_data)
+II,putaran 1: J total pada kandidat M0 (bagian prior permintaan tidak dapat disusun ulang),167.76,160.13,7.6299999999999955,0.0,,berbeda,kandidat_prediksi_surrogate_800titik_20261210.csv
+II,putaran 1: J total pada kandidat M1 (bagian prior permintaan tidak dapat disusun ulang),118.23,97.71,20.52000000000001,0.0,,berbeda,kandidat_prediksi_surrogate_800titik_20261210.csv

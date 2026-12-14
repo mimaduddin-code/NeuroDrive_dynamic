@@ -1,0 +1,16 @@
+[sama           ] rekaman mentah: asli 30191 | tulis ulang 30191 | selisih 0
+[sama           ] rekaman bersih: asli 30177 | tulis ulang 30177 | selisih 0
+[sama           ] hari dengan V_f malam (min lengan): asli 112 | tulis ulang 112 | selisih 0
+[sama           ] proksi tundaan_s (30.177 rekaman): asli larik (30177,), rerata 137.936 | tulis ulang larik (30177,), rerata 137.936 | selisih 0
+[sama           ] proksi antrean_m (30.177 rekaman): asli larik (30177,), rerata 157.588 | tulis ulang larik (30177,), rerata 157.588 | selisih 0
+[sama           ] proksi delta (30.177 rekaman): asli larik (30177,), rerata 2.49961 | tulis ulang larik (30177,), rerata 2.49961 | selisih 0
+[sama           ] proksi rho (30.177 rekaman): asli larik (30177,), rerata 0.635548 | tulis ulang larik (30177,), rerata 0.635548 | selisih 0
+[sama           ] proksi vol_inversi_antrean_kend (30.177 rekaman): asli larik (30177,), rerata 3390.11 | tulis ulang larik (30177,), rerata 3390.11 | selisih 0
+[sama           ] kelas: rekaman berbeda: asli 0 | tulis ulang 0 | selisih 0
+[sama           ] ambang delta Barat padat: asli 3.04 | tulis ulang 3.04 | selisih 0
+[sama           ] ambang delta Barat jenuh: asli 4.88 | tulis ulang 4.88 | selisih 0
+[dalam toleransi] target per lengan x kelas (Tabel 3): asli larik (16, 14), rerata 511.912 | tulis ulang larik (16, 14), rerata 511.912 | selisih 0.001
+[sama           ] kelas menurut hujan (Gambar 3E): asli larik (8, 9), rerata 486.88 | tulis ulang larik (8, 9), rerata 486.88 | selisih 0
+[sama           ] set sintetis: maks|beda| numerik 20 replikasi: asli 0 | tulis ulang 0 | selisih 0
+[sama           ] set sintetis: kelas berbeda: asli 0 | tulis ulang 0 | selisih 0
+selesai tahap I: 15 dari 15 cek lolos

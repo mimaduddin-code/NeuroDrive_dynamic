@@ -1,0 +1,11 @@
+tahap,besaran,asli,tulis_ulang,selisih_maks,toleransi,satuan,status,sumber_asli
+II,surrogate 840: jumlah run latih,840,840,0.0,0.0,,sama,sel notebook 40
+II,surrogate 840: bobot W1 sama dengan surrogate840_ulang.pkl,0,0,0.0,0.0,,sama,surrogate840_ulang.pkl (sel 40)
+II,"target set sintetis 06-21 (tundaan, antrean, volume)","larik (16, 3), rerata 1406.67","larik (16, 3), rerata 1406.67",2.2737367544323206e-13,1e-06,,sama,jangkar_permintaan_set_sintetis_siang0621_20261211.csv
+II,volume jangkar normal-jenuh (12 sel): selisih relatif maks (%),0,0.63588,0.6358798786858078,1.0,%,dalam toleransi,ketersediaan_jangkar_3target_siang0621_20261211.csv; surrogate 840 akun Team tidak tersimpan
+II,volume jangkar lenggang (4 sel): selisih relatif maks (%),0,41.3921,41.39209262160224,1.0,%,berbeda,ketersediaan_jangkar_3target_siang0621_20261211.csv; permukaan biaya lenggang datar
+II,rentang volume jangkar lenggang-jenuh per lengan,"larik (8,), rerata 2373.88","larik (8,), rerata 2462.5",477.0,120.0,kend/jam,berbeda,naskah Demand Anchor
+II,target tundaan di dalam pita theta (16 sel),"larik (16,), rerata 0.8125","larik (16,), rerata 0.75",1.0,0.0,,berbeda,ketersediaan_jangkar_3target_siang0621_20261211.csv
+II,|z| maksimum kemiringan theta terhadap ln delta (normal-jenuh),0.34,0.31,0.030000000000000027,0.3,,dalam toleransi,"naskah Demand Anchor (|z| <= 0,34)"
+II,"sd ln delta akibat theta (lenggang, normal, padat, jenuh)","larik (4,), rerata 0.34125","larik (4,), rerata 0.345",0.016999999999999987,0.05,,dalam toleransi,"kondisi_dari_perilaku_sobol_jangkar_siang0621_20261211.csv; naskah 0,07 dan 0,37-0,50"
+II,ST ln delta per kelas x parameter (40),"larik (40,), rerata 0.113466","larik (40,), rerata 0.114213",0.20044060617654136,0.05,,berbeda,kondisi_dari_perilaku_sobol_jangkar_siang0621_20261211.csv

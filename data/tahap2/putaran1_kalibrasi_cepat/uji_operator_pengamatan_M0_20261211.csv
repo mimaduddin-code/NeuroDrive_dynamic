@@ -1,0 +1,4 @@
+operator,J,MAPE_lenggang,MAPE_normal,MAPE_padat,MAPE_jenuh,MAPE_tanpa_lenggang,rasio_volume_jenuh_lenggang,gamma,P1,P6,P7,P10
+tundaan+antrean_relatif,169.5,49.4,4.6,12.3,18.7,11.9,1.19 / 1.50 / 1.50 / 1.54,,2,0.86,8.14,4.91
+tundaan_saja,10.4,5.6,0.4,0.0,0.9,0.5,3.02 / 4.27 / 2.48 / 2.54,,1,1.71,4.44,3.05
+antrean_elastis,119.6,38.1,4.9,9.7,8.5,7.7,1.19 / 1.96 / 1.76 / 1.97,1.30 / 1.42 / 1.41 / 1.30,2,2.66,1.68,3.32

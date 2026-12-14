@@ -1,0 +1,16 @@
+tahap,besaran,asli,tulis_ulang,selisih_maks,toleransi,satuan,status,sumber_asli
+I,rekaman mentah,30191,30191,0.0,0.0,,sama,"naskah v8, Monitoring"
+I,rekaman bersih,30177,30177,0.0,0.0,,sama,"naskah v8, Monitoring"
+I,hari dengan V_f malam (min lengan),112,112,0.0,0.0,,sama,"naskah v8, Monitoring"
+I,proksi tundaan_s (30.177 rekaman),"larik (30177,), rerata 137.936","larik (30177,), rerata 137.936",0.0,0.0,,sama,proksi_per_rekaman_20261209_v2.csv
+I,proksi antrean_m (30.177 rekaman),"larik (30177,), rerata 157.588","larik (30177,), rerata 157.588",0.0,0.0,,sama,proksi_per_rekaman_20261209_v2.csv
+I,proksi delta (30.177 rekaman),"larik (30177,), rerata 2.49961","larik (30177,), rerata 2.49961",0.0,0.0,,sama,proksi_per_rekaman_20261209_v2.csv
+I,proksi rho (30.177 rekaman),"larik (30177,), rerata 0.635548","larik (30177,), rerata 0.635548",0.0,0.0,,sama,proksi_per_rekaman_20261209_v2.csv
+I,proksi vol_inversi_antrean_kend (30.177 rekaman),"larik (30177,), rerata 3390.11","larik (30177,), rerata 3390.11",0.0,0.0,,sama,proksi_per_rekaman_20261209_v2.csv
+I,kelas: rekaman berbeda,0,0,0.0,0.0,,sama,proksi_per_rekaman_20261209_v2.csv
+I,ambang delta Barat padat,3.04,3.04,0.0,0.0,,sama,README langkah 04
+I,ambang delta Barat jenuh,4.88,4.88,0.0,0.0,,sama,README langkah 04
+I,target per lengan x kelas (Tabel 3),"larik (16, 14), rerata 511.912","larik (16, 14), rerata 511.912",0.0010000000000331966,0.0011,,dalam toleransi,target ..._v3.csv (pembulatan 3 desimal)
+I,kelas menurut hujan (Gambar 3E),"larik (8, 9), rerata 486.88","larik (8, 9), rerata 486.88",0.0,0.0,,sama,kelas_menurut_hujan_..._v3.csv
+I,set sintetis: maks|beda| numerik 20 replikasi,0,0,0.0,0.0,,sama,sintesis20_rekaman_20261214.npz
+I,set sintetis: kelas berbeda,0,0,0.0,0.0,,sama,sintesis20_rekaman_20261214.npz

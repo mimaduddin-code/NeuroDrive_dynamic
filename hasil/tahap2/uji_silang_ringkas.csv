@@ -1,0 +1,13 @@
+keluaran,kelas,n_nyata,n_arah_sama,spearman_absPRCC_ST,n_titik_lengan
+d500,lenggang,4,4,0.903,478
+d500,normal,6,6,0.83,1204
+d500,padat,6,6,0.976,155
+d500,jenuh,8,6,0.83,1363
+q,lenggang,6,5,0.964,478
+q,normal,6,6,0.964,1204
+q,padat,6,6,0.915,155
+q,jenuh,7,5,0.77,1363
+d50,lenggang,6,6,0.842,478
+d50,normal,6,6,0.721,1204
+d50,padat,6,6,0.927,155
+d50,jenuh,8,8,0.891,1363

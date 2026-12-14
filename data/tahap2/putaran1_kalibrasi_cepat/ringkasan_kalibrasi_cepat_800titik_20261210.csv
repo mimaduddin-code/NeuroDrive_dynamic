@@ -1,0 +1,7 @@
+varian,model,J_min,J_data,n_setara,seed_konvergen,lebar_median,lebar_maks,param_lebar_gt50,MAPE_tundaan_vs_Google,U_tundaan,MAPE_antrean_relatif,jarak_ke_LHS_maks
+opsi3_semua_bebas,M0,167.8,143.1,4,2,0.22,0.58,"P10, P4",20.8,0.091,15.2,0.592
+opsi3_semua_bebas,M1,123.1,82.7,3,0,0.13,0.99,"P4, P5, P6, P7",14.6,0.071,9.8,0.861
+opsi2_P1_P6_P7_P10,M0,179.3,156.8,10,2,0.34,0.47,,23.1,0.098,15.5,0.814
+opsi2_P1_P6_P7_P10,M1,142.7,109.0,6,0,0.08,0.71,"P1, P10, P6, P7",17.9,0.082,12.5,0.943
+opsi1_P1_P6-P10,M0,173.2,150.9,1,1,0.0,0.0,,22.3,0.105,15.7,0.967
+opsi1_P1_P6-P10,M1,134.3,103.8,8,0,0.25,0.97,"P6, P7, P8, P9",17.1,0.077,10.4,0.857

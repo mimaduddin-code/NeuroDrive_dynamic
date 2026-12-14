@@ -1,0 +1,48 @@
+[sama           ] desain LHS800: selisih numerik: asli 0 | tulis ulang 0 | selisih 0
+[sama           ] desain LHS800: pelanggaran D4: asli 0 | tulis ulang 0 | selisih 0
+[sama           ] desain LHS800: titik P1 = 1: asli 80 | tulis ulang 80 | selisih 0
+[sama           ] uji kering COM: rekaman terbaca sebagai data latih: asli 1 | tulis ulang 1 | selisih 0
+[sama           ] uji kering COM: P7 dikirim sebagai pecahan: asli 0.065094 | tulis ulang 0.065094 | selisih 0
+[sama           ] run VISSIM II_l06_l07_LHS800_800run: asli 800 | tulis ulang 800 | selisih 0
+[sama           ] run VISSIM II_putaran1_verifikasi_40run: asli 40 | tulis ulang 40 | selisih 0
+[sama           ] run VISSIM III_B2_B300_1200run: asli 1200 | tulis ulang 1200 | selisih 0
+[sama           ] run VISSIM IV_l13_putaran2_100run: asli 100 | tulis ulang 100 | selisih 0
+[sama           ] run VISSIM IV_l13_putaran3_60run: asli 60 | tulis ulang 60 | selisih 0
+[sama           ] run VISSIM total: asli 2200 | tulis ulang 2200 | selisih 0
+[sama           ] data latih: jumlah titik: asli 800 | tulis ulang 800 | selisih 0
+[sama           ] data latih: P, skala, d500, d50, q (12 keluaran): asli larik (800, 26), rerata 81.4079 | tulis ulang larik (800, 26), rerata 81.4079 | selisih 5.68e-14
+[sama           ] R2 CV 14-8-1 per keluaran (12): asli larik (12,), rerata 0.940392 | tulis ulang larik (12,), rerata 0.940392 | selisih 0
+[sama           ] MAPE CV 14-8-1 per keluaran (12): asli larik (12,), rerata 5.27085 | tulis ulang larik (12,), rerata 5.27085 | selisih 0
+[sama           ] RMSE_log CV per keluaran (12): asli larik (12,), rerata 0.079025 | tulis ulang larik (12,), rerata 0.079025 | selisih 0
+[sama           ] R2 CV banding arsitektur d500 (14-16-1, 14-16-8-1, 14-8-1): asli larik (3,), rerata 0.977 | tulis ulang larik (3,), rerata 0.977 | selisih 0
+[sama           ] R2 CV banding arsitektur q (14-16-1, 14-16-8-1, 14-8-1): asli larik (3,), rerata 0.987 | tulis ulang larik (3,), rerata 0.987 | selisih 0
+[sama           ] R2 CV banding arsitektur d50 (14-16-1, 14-16-8-1, 14-8-1): asli larik (3,), rerata 0.829 | tulis ulang larik (3,), rerata 0.829 | selisih 0
+[sama           ] kurva belajar MAPE (jenis x n_latih): asli larik (12,), rerata 14.0303 | tulis ulang larik (12,), rerata 14.0303 | selisih 0
+[sama           ] jumlah bobot 14-8-1 / 14-16-8-1: asli larik (2,), rerata 257 | tulis ulang larik (2,), rerata 257 | selisih 0
+[sama           ] rasio deteksi d* (16 varian): asli larik (16,), rerata 1.46813 | tulis ulang larik (16,), rerata 1.46813 | selisih 0
+[sama           ] kelas titik-lengan LHS (surrogate, theta tengah): label berbeda: asli 0 | tulis ulang 0 | selisih 0
+[sama           ] titik-lengan per kelas (lenggang, normal, padat, jenuh): asli larik (4,), rerata 800 | tulis ulang larik (4,), rerata 800 | selisih 0
+[sama           ] Sobol global ST (12 keluaran x 14 masukan): asli larik (168,), rerata 0.0788738 | tulis ulang larik (168,), rerata 0.0788738 | selisih 0
+[sama           ] ST permintaan lengan sendiri, tundaan lengan dan antrean: asli larik (2,), rerata 0.97 | tulis ulang larik (2,), rerata 0.97 | selisih 0
+[sama           ] Sobol bersyarat kelas ST (sel bersama): asli larik (390,), rerata 0.120932 | tulis ulang larik (390,), rerata 0.120932 | selisih 0
+[sama           ] ST tundaan lengan: P1 lenggang; P6, P7, P10 padat dan jenuh (%): asli larik (7,), rerata 38.1429 | tulis ulang larik (7,), rerata 38.1429 | selisih 0
+[sama           ] efek P10 kuartil atas-bawah pada tundaan lengan (s): asli larik (4,), rerata 61.7 | tulis ulang larik (4,), rerata 61.7 | selisih 0
+[sama           ] R2 d* pada ln tundaan lengan, kelas padat (min, maks): asli larik (2,), rerata 0.47 | tulis ulang larik (2,), rerata 0.47 | selisih 0
+[sama           ] PRCC VISSIM per kelas (semua sel): asli larik (165,), rerata 0.195967 | tulis ulang larik (165,), rerata 0.195967 | selisih 0
+[sama           ] PRCC padat tundaan lengan P1, P6, P7, P8, P9, P10: asli larik (6,), rerata 0.64 | tulis ulang larik (6,), rerata 0.64 | selisih 0
+[sama           ] Olden relatif (%): asli larik (168,), rerata 6.32151 | tulis ulang larik (168,), rerata 6.32151 | selisih 0
+[sama           ] uji silang asli: efek nyata dan arah sama: asli larik (2,), rerata 72.5 | tulis ulang larik (2,), rerata 72.5 | selisih 0
+[sama           ] uji silang tulis ulang: efek nyata dan arah sama: asli larik (2,), rerata 72.5 | tulis ulang larik (2,), rerata 72.5 | selisih 0
+[sama           ] Spearman |PRCC| lawan ST, 3 keluaran x 4 kelas (min, maks), tabel dibulatkan: asli larik (2,), rerata 0.84 | tulis ulang larik (2,), rerata 0.84 | selisih 0
+[sama           ] Spearman |PRCC| lawan ST, 3 keluaran x 4 kelas (min, maks), nilai penuh: asli larik (2,), rerata 0.85 | tulis ulang larik (2,), rerata 0.85 | selisih 0
+[sama           ] verifikasi 40 run: rerata lima benih (96 sel): asli larik (96,), rerata 123.771 | tulis ulang larik (96,), rerata 123.771 | selisih 5.68e-14
+[sama           ] verifikasi 40 run: galat surrogate (96 sel): asli larik (96,), rerata -0.0408396 | tulis ulang larik (96,), rerata -0.0408396 | selisih 9.71e-17
+[sama           ] Tabel verifikasi M0: d500, q, d50 (min-maks, %): asli larik (6,), rerata 8.68333 | tulis ulang larik (6,), rerata 8.68333 | selisih 0
+[sama           ] Tabel verifikasi M1: d500, q, d50 (min-maks, %): asli larik (6,), rerata 15.5333 | tulis ulang larik (6,), rerata 15.5333 | selisih 0
+[sama           ] CV benih median d500, q, d50 (%): asli larik (3,), rerata 8.13333 | tulis ulang larik (3,), rerata 8.13333 | selisih 0
+[dalam toleransi] putaran 1: J bagian data pada kandidat M0 (fungsi biaya disusun ulang): asli 143.1 | tulis ulang 143.7 | selisih 0.6
+[berbeda        ] putaran 1: J total pada kandidat M0 (bagian prior permintaan tidak dapat disusun ulang): asli 167.76 | tulis ulang 160.13 | selisih 7.63
+   M0: J 160.13 = data 143.65 + prior permintaan 16.47
+[berbeda        ] putaran 1: J total pada kandidat M1 (bagian prior permintaan tidak dapat disusun ulang): asli 118.23 | tulis ulang 97.71 | selisih 20.5
+   M1: J 97.71 = data 79.17 + prior permintaan 18.54
+selesai tahap II dalam 2 s: {'sama': 42, 'berbeda': 2, 'dalam toleransi': 1}

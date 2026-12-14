@@ -1,0 +1,24 @@
+tahap,besaran,asli,tulis_ulang,selisih_maks,toleransi,satuan,status,sumber_asli
+III,desain B300: run,1200,1200,0.0,0.0,,sama,README kampanye_profilB300_20261211
+III,desain B300: set,300,300,0.0,0.0,,sama,README kampanye_profilB300_20261211
+III,"desain B300: set per nilai P1 (min, maks)","larik (2,), rerata 30","larik (2,), rerata 30",0.0,0.0,,sama,README kampanye_profilB300_20261211
+III,desain B300: pelanggaran D4,0,0,0.0,0.0,,sama,README kampanye_profilB300_20261211
+III,desain B300: theta sama di empat kelas,1,1,0.0,0.0,,sama,README kampanye_profilB300_20261211
+III,desain B300: permintaan naik lenggang->jenuh,1,1,0.0,0.0,,sama,README kampanye_profilB300_20261211
+III,"desain B300: benih 1001..1300, satu per set",1,1,0.0,0.0,,sama,README kampanye_profilB300_20261211
+III,desain B300: di dalam rentang LHS,1,1,0.0,0.0,,sama,README kampanye_profilB300_20261211
+III,"B300: desain di jsonl = berkas desain (P, skala, benih)","larik (1200, 15), rerata 103.917","larik (1200, 15), rerata 103.917",0.0,0.0,,sama,desain_profilB_300set_20261211.csv
+III,B300: benih yang dipakai VISSIM = benih desain,0,0,0.0,0.0,,sama,hasil_profilB.jsonl
+III,B300: set lengkap 4 kelas,300,300,0.0,0.0,,sama,hasil_profilB.jsonl
+III,kurva belajar pembaca: R2 CV bersama dan per kelas (5 ukuran x 22),"larik (5, 22), rerata 0.096151","larik (5, 22), rerata 0.096151",9.71445146547012e-17,0.005,,sama,pembaca_B_akhir_kurva_belajar_20261213.csv
+III,"alpha terpilih (bersama, per kelas) sama",1,1,0.0,0.0,,sama,pembaca_B_akhir_kurva_belajar_20261213.csv
+III,"R2 CV pembaca per kelas P1, P6, P7, P10 (300 set)","larik (4,), rerata 0.225","larik (4,), rerata 0.225",0.0,0.005,,sama,naskah Bayesian Calibration and Concept B
+III,kappa d50 per lengan (dihitung ulang dari posterior M2 putaran 2),"larik (4,), rerata 1.54767","larik (4,), rerata 1.54767",2.220446049250313e-16,0.01,,sama,B5_akhir_kappa_d50_M2P1diskret_20261213.csv
+III,"kappa d50 Barat, Utara, Timur, Selatan","larik (4,), rerata 1.55","larik (4,), rerata 1.55",0.0,0.005,,sama,README B5_akhir_20261213
+III,theta_B per kelas (40 nilai),"larik (40,), rerata 37.7195","larik (40,), rerata 37.7195",3.552713678800501e-15,3.5,,sama,B5_akhir_thetaB_per_kelas_20261213.csv
+III,sd antarlipatan pembaca per kelas (40 nilai),"larik (40,), rerata 2.85537","larik (40,), rerata 2.85537",1.3322676295501878e-14,0.05,,sama,B5_akhir_thetaB_per_kelas_20261213.csv
+III,theta_B bersama (10 nilai),"larik (10,), rerata 35.3888","larik (10,), rerata 35.3888",2.842170943040401e-14,3.5,,sama,B5_akhir_thetaB_bersama_20261213.csv
+III,theta_B P1 (lenggang..jenuh),"larik (4,), rerata 3.225","larik (4,), rerata 3.225",0.0,0.05,,sama,naskah Tabel theta
+III,theta_B P6 (s),"larik (4,), rerata 1.52","larik (4,), rerata 1.52",0.0,0.005,,sama,naskah Tabel theta
+III,theta_B P7 (%),"larik (4,), rerata 5.55","larik (4,), rerata 5.55",0.0,0.05,,sama,naskah Tabel theta
+III,theta_B P10,"larik (4,), rerata 2.785","larik (4,), rerata 2.785",0.0,0.005,,sama,naskah Tabel theta
